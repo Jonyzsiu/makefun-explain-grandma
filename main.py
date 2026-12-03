@@ -15,7 +15,7 @@ SENTENCE = (
     "take home real prize money. Your grandson just cheers them on!"
 )
 
-OUTPUT_NAME = "answer.txt"
+OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 280
 
 

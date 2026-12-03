@@ -10,7 +10,7 @@ sentence, plain enough for someone who has never heard of AI agents.
 ## What it does
 
 `main.py` holds a single hand-written sentence comparing make.fun to a
-village fair, then writes that sentence to a file. Nothing is fetched
+village fair, then writes it to a file. Nothing is fetched
 from the network and nothing is generated at run time.
 
 ## Run it
@@ -21,7 +21,7 @@ python3 main.py
 
 ## Output
 
-The program writes `answer.txt` into the directory named by the
+The program writes `entry.txt` into the directory named by the
 `MAKEFUN_OUTPUT_DIR` environment variable (or an `output/` folder
 next to it when the variable is not set). The file holds exactly one
 line of at most 280 characters: the grandma-friendly explanation.
